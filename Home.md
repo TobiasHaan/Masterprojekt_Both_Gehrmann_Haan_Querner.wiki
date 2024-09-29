@@ -1,0 +1,1 @@
+Welcome to the Masterprojekt_Both_Gehrmann_Haan_Querner wiki!
