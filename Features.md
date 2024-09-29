@@ -2,4 +2,6 @@ In its current state, the tool can read a thesis in a pdf format and calculate v
 
 The tool can create box and violin plots for each of the calculated values, showing the average distribution across all the analyzed theses.
 
-The csv file can be loaded and the calculated values of a thesis added to it.
+The csv file can be loaded and the calculated values of a thesis added to it, then locally saved.
+
+A local copy of an annotated thesis pdf can be created, which will also save locally.
