@@ -12,3 +12,5 @@ We require the following packages to ensure the project runs:
 * statistics
 * streamlit
 * tkinter
+
+See also requirements.txt
