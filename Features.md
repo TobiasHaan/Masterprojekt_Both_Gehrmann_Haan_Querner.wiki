@@ -5,3 +5,5 @@ The tool can create box and violin plots for each of the calculated values, show
 The csv file can be loaded and the calculated values of a thesis added to it, then locally saved.
 
 A local copy of an annotated thesis pdf can be created, which will also save locally.
+
+The Element MitAnnotationDE.py provides the possibility to get annotations into the uploaded PDF documents.
