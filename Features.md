@@ -6,4 +6,4 @@ The csv file can be loaded and the calculated values of a thesis added to it, th
 
 A local copy of an annotated thesis pdf can be created, which will also save locally.
 
-The Element MitAnnotationDE.py provides the possibility to get annotations into the uploaded PDF documents.
+Also the element "MitAnnotationDE.py" provides the functionality to get annotations into the uploaded PDF documents and compare the documents among each other. The aim is also to highlight inconsistencies within the texts, however, this function has not yet been fully implemented.
